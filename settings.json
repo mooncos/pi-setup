@@ -1,7 +1,7 @@
 {
   "defaultModel": "eu.anthropic.claude-opus-5-5",
   "defaultProvider": "amazon-bedrock",
-  "lastChangelogVersion": "1.4.0",
+  "lastChangelogVersion": "1.6.0",
   "npmCommand": [
     "npm"
   ],
@@ -50,5 +50,10 @@
       }
     }
   },
-  "theme": "light"
+  "theme": "light",
+  "extensionChangelogVersions": {
+    "{\"source\":\"git:git@github.com:nicobailon/pi-subagents.git\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"git:git@github.com:nicobailon/pi-intercom.git\",\"scope\":\"user\"}": "0.19.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
+  }
 }

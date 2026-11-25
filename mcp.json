@@ -5,7 +5,8 @@
       "args": [
         "-y",
         "@viajante/mcp"
-      ]
+      ],
+      "enabled": false
     },
     "slack": {
       "url": "https://mcp.slack.com/mcp",
